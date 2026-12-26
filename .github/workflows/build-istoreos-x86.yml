@@ -23,7 +23,8 @@ env:
   UPLOAD_RELEASE: true
   TZ: Asia/Shanghai
   GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-  permissions:
+
+permissions:
   contents: write
 
 jobs:
